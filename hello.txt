@@ -1,1 +1,2 @@
 Hello GitHub! This is my first practice project.
+I am learning Git commands using Git Bash.
